@@ -1,0 +1,9 @@
+# Ignore installed dependencies in both apps.
+**/node_modules/
+# Keep environment settings and JWT secrets out of Git.
+**/.env
+# Keep uploaded audio and generated frontend bundles out of Git.
+backend/uploads/
+frontend/dist/
+# Ignore generated TypeScript build state.
+**/*.tsbuildinfo

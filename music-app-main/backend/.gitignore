@@ -1,0 +1,35 @@
+# Ignore backend dependencies installed from package-lock.json.
+node_modules/
+# Keep local database settings and JWT secrets out of version control.
+.env
+# Keep uploaded song files out of source control.
+uploads/
+# Local test account names only; credentials are not stored here.
+# Emma No Well
+# Spookey
+# Rema
+# Kunle
+# Seewhy
+
+# Test account details retained for local development.
+name:emma no well
+email:emma@gmail.com
+password:12345678
+
+name:Spookey
+email:spook@gmail.com
+password:12345678
+role:musician
+
+name:Rema
+email:remboy@gmail.com
+password:1234567880
+role:musician
+
+name:kunle
+email:kunboy@gmail.com
+password:123456788970
+
+name:seewhy
+email:seewhy@admin.com
+password:##12345
